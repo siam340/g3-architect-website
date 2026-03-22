@@ -127,7 +127,21 @@ main > section{
     margin-bottom: 0;
     
 }
+#experience-badge{
+    padding: 45px 42px;
+ font-size: 1.5rem;
+ font-weight: 500;
+ margin-left: -100px;
+ margin-top: -100px;
+}
+#Experience-year{
+    font-size: 4rem;
+    font-weight: 700;
 
+}
+.featured-architected img{
+width: 100%;
+}
 /*some facts related styles*/
 .facts-container{
     display: grid;
@@ -171,12 +185,25 @@ main > section{
 .sponsor-compsnics img{
     filter: grayscale(100%);
 }
+.copy{
+    max-width: 1440px;
+    height: 100px;
+    background-color: #FFF4E7;
+    font-size: 1.10rem;
+    
+    margin: 240px 135px ;
+    text-align: center;
+    align-content: center;
+    
+    
+}
     
 /*responsive media query*/
 @media  screen and (max-width: 576px) {
     .navbar, 
     .nav-links, 
-    .teams{
+    .teams,
+    .feature{
         flex-direction: column;
     }
     .team-img-container, 
@@ -197,14 +224,31 @@ main > section{
     .our-features{
     margin-left: 20px;
     }
+    #experience-badge{
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+    .copy{
+    
+    
+    
+    font-size: 0.65rem;
+    height: 50px;
+    margin: 24px 20px ;
+    
+    
+}
 }
 
 
 /*medium size device */
 @media screen and (min-width:576px) and (max-width:992px){
-    .teams{
+    .teams, .feature{
         flex-direction: column;
     }
+      #experience-badge{
+        margin-top: 20px;
+        margin-left: 20px;}
     .our-features{
         margin-left: 50px auto;
     }
